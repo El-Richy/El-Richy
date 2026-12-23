@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Sebastián · El Richy. Apps web y móviles, herramientas con IA, trading algorítmico. Keep It Simple, Stay Chill." src="assets/header-dark.svg" width="100%">
+  <img alt="Sebastián · El Richy. Construyo apps web y móviles, creo herramientas con IA y automatizo estrategias de trading. Keep It Simple, Stay Chill." src="assets/header-dark.svg" width="100%">
 </picture>
 
 <br>

@@ -20,17 +20,17 @@
 .ping{animation:pulse 2s ease-out 2.6s infinite}
 .r1{animation:rise .7s ease .1s both}.r2{animation:rise .7s ease .3s both}.r3{animation:rise .7s ease .5s both}.r4{animation:rise .7s ease .7s both}
 @keyframes ty0{0%{transform:scaleX(0)}0.00%{transform:scaleX(0);animation-timing-function:steps(28)}10.00%{transform:scaleX(1)}26.67%{transform:scaleX(1);animation-timing-function:steps(28)}31.67%{transform:scaleX(0)}100%{transform:scaleX(0)}}
-@keyframes cu0{0%{transform:translateX(0px)}0.00%{transform:translateX(0px);animation-timing-function:steps(28)}10.00%{transform:translateX(285.6px)}26.67%{transform:translateX(285.6px);animation-timing-function:steps(28)}31.67%{transform:translateX(0px)}100%{transform:translateX(0px)}}
+@keyframes cu0{0%{transform:translateX(0px)}0.00%{transform:translateX(0px);animation-timing-function:steps(28)}10.00%{transform:translateX(319.2px)}26.67%{transform:translateX(319.2px);animation-timing-function:steps(28)}31.67%{transform:translateX(0px)}100%{transform:translateX(0px)}}
 @keyframes sh0{0%,0.00%{opacity:0}0.01%,31.67%{opacity:1}31.68%,100%{opacity:0}}
 .ty0{transform-box:fill-box;transform-origin:left;transform:scaleX(1);animation:ty0 13.5s linear 1s infinite}
-.cu0{transform:translateX(285.6px);opacity:1;animation:cu0 13.5s linear 1s infinite,sh0 13.5s linear 1s infinite}
+.cu0{transform:translateX(319.2px);opacity:1;animation:cu0 13.5s linear 1s infinite,sh0 13.5s linear 1s infinite}
 @keyframes ty1{0%{transform:scaleX(0)}33.33%{transform:scaleX(0);animation-timing-function:steps(24)}43.33%{transform:scaleX(1)}60.00%{transform:scaleX(1);animation-timing-function:steps(24)}65.00%{transform:scaleX(0)}100%{transform:scaleX(0)}}
-@keyframes cu1{0%{transform:translateX(0px)}33.33%{transform:translateX(0px);animation-timing-function:steps(24)}43.33%{transform:translateX(244.8px)}60.00%{transform:translateX(244.8px);animation-timing-function:steps(24)}65.00%{transform:translateX(0px)}100%{transform:translateX(0px)}}
+@keyframes cu1{0%{transform:translateX(0px)}33.33%{transform:translateX(0px);animation-timing-function:steps(24)}43.33%{transform:translateX(273.6px)}60.00%{transform:translateX(273.6px);animation-timing-function:steps(24)}65.00%{transform:translateX(0px)}100%{transform:translateX(0px)}}
 @keyframes sh1{0%,33.33%{opacity:0}33.34%,65.00%{opacity:1}65.01%,100%{opacity:0}}
 .ty1{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:ty1 13.5s linear 1s infinite}
 .cu1{transform:translateX(0.0px);opacity:0;animation:cu1 13.5s linear 1s infinite,sh1 13.5s linear 1s infinite}
 @keyframes ty2{0%{transform:scaleX(0)}66.67%{transform:scaleX(0);animation-timing-function:steps(33)}76.67%{transform:scaleX(1)}93.33%{transform:scaleX(1);animation-timing-function:steps(33)}98.33%{transform:scaleX(0)}100%{transform:scaleX(0)}}
-@keyframes cu2{0%{transform:translateX(0px)}66.67%{transform:translateX(0px);animation-timing-function:steps(33)}76.67%{transform:translateX(336.6px)}93.33%{transform:translateX(336.6px);animation-timing-function:steps(33)}98.33%{transform:translateX(0px)}100%{transform:translateX(0px)}}
+@keyframes cu2{0%{transform:translateX(0px)}66.67%{transform:translateX(0px);animation-timing-function:steps(33)}76.67%{transform:translateX(376.2px)}93.33%{transform:translateX(376.2px);animation-timing-function:steps(33)}98.33%{transform:translateX(0px)}100%{transform:translateX(0px)}}
 @keyframes sh2{0%,66.67%{opacity:0}66.68%,98.33%{opacity:1}98.34%,100%{opacity:0}}
 .ty2{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:ty2 13.5s linear 1s infinite}
 .cu2{transform:translateX(0.0px);opacity:0;animation:cu2 13.5s linear 1s infinite,sh2 13.5s linear 1s infinite}
@@ -40,9 +40,9 @@
 <radialGradient id="g" cx="80%" cy="35%" r="55%"><stop offset="0" stop-color="#F0611A" stop-opacity=".38"/><stop offset="1" stop-color="#F0611A" stop-opacity="0"/></radialGradient>
 <linearGradient id="fade" x1="0" x2="1"><stop offset=".45" stop-color="#0C0C0C" stop-opacity="1"/><stop offset="1" stop-color="#0C0C0C" stop-opacity="0"/></linearGradient>
 <linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0611A" stop-opacity=".28"/><stop offset="1" stop-color="#F0611A" stop-opacity="0"/></linearGradient>
-<clipPath id="tc0"><rect class="ty0" x="131.6" y="70" width="287.6" height="30"/></clipPath>
-<clipPath id="tc1"><rect class="ty1" x="131.6" y="70" width="246.8" height="30"/></clipPath>
-<clipPath id="tc2"><rect class="ty2" x="131.6" y="70" width="338.6" height="30"/></clipPath>
+<clipPath id="tc0"><rect class="ty0" x="21.8" y="194" width="321.2" height="30"/></clipPath>
+<clipPath id="tc1"><rect class="ty1" x="21.8" y="194" width="275.6" height="30"/></clipPath>
+<clipPath id="tc2"><rect class="ty2" x="21.8" y="194" width="378.2" height="30"/></clipPath>
 <clipPath id="card"><rect width="1200" height="380" rx="24"/></clipPath>
 </defs>
 <g clip-path="url(#card)">
@@ -60,20 +60,20 @@
 </g>
 
 <g transform="translate(72,0)">
-<g class="r1"><text class="m" x="0" y="92" font-size="17" textLength="122.4" lengthAdjust="spacingAndGlyphs" fill="#9A9590"><tspan fill="#F0611A">~/el-richy</tspan> $</text>
-<text class="m" x="132.6" y="92" font-size="17" textLength="285.6" lengthAdjust="spacingAndGlyphs" fill="#F5F2EE" clip-path="url(#tc0)">construyo apps web y móviles</text>
-<g class="cu0"><rect class="cur" x="134.6" y="77" width="9" height="19" fill="#F0611A"/></g>
-<text class="m" x="132.6" y="92" font-size="17" textLength="244.8" lengthAdjust="spacingAndGlyphs" fill="#F5F2EE" clip-path="url(#tc1)">creo herramientas con IA</text>
-<g class="cu1"><rect class="cur" x="134.6" y="77" width="9" height="19" fill="#F0611A"/></g>
-<text class="m" x="132.6" y="92" font-size="17" textLength="336.6" lengthAdjust="spacingAndGlyphs" fill="#F5F2EE" clip-path="url(#tc2)">automatizo estrategias de trading</text>
-<g class="cu2"><rect class="cur" x="134.6" y="77" width="9" height="19" fill="#F0611A"/></g></g>
+<text class="m r1" x="0" y="92" font-size="17" fill="#9A9590"><tspan fill="#F0611A">~/el-richy</tspan> $ whoami</text>
 <text class="t r2" x="-3" y="168" font-size="64" letter-spacing="-1.5" fill="#F5F2EE">Sebastián <tspan fill="#F0611A">·</tspan> El Richy</text>
-<text class="b r3" x="0" y="214" font-size="22" fill="#9A9590">Apps web y móviles  ·  Herramientas con IA  ·  Trading algorítmico</text>
-<g class="r4" transform="translate(0,262)">
+<g class="r3"><text class="m" x="0" y="216" font-size="19" font-weight="700" fill="#F0611A">›</text>
+<text class="m" x="22.8" y="216" font-size="19" textLength="319.2" lengthAdjust="spacingAndGlyphs" fill="#F5F2EE" clip-path="url(#tc0)">construyo apps web y móviles</text>
+<g class="cu0"><rect class="cur" x="24.8" y="201" width="10" height="20" fill="#F0611A"/></g>
+<text class="m" x="22.8" y="216" font-size="19" textLength="273.6" lengthAdjust="spacingAndGlyphs" fill="#F5F2EE" clip-path="url(#tc1)">creo herramientas con IA</text>
+<g class="cu1"><rect class="cur" x="24.8" y="201" width="10" height="20" fill="#F0611A"/></g>
+<text class="m" x="22.8" y="216" font-size="19" textLength="376.2" lengthAdjust="spacingAndGlyphs" fill="#F5F2EE" clip-path="url(#tc2)">automatizo estrategias de trading</text>
+<g class="cu2"><rect class="cur" x="24.8" y="201" width="10" height="20" fill="#F0611A"/></g></g>
+<g transform="translate(0,262)"><g class="r4">
 <rect x="0" y="0" width="86" height="34" rx="17" fill="#F0611A" fill-opacity=".14" stroke="#F0611A" stroke-opacity=".45"/>
 <text class="m" x="43" y="23" font-size="15" font-weight="700" text-anchor="middle" fill="#F0611A">K.I.S.S.</text>
 <text class="t" x="106" y="26" font-size="25" fill="#F5F2EE" letter-spacing="-.2"><tspan fill="#F0611A">K</tspan>eep <tspan fill="#F0611A">I</tspan>t <tspan fill="#F0611A">S</tspan>imple, <tspan fill="#F0611A">S</tspan>tay Chill</text>
-</g>
+</g></g>
 </g>
 <rect x=".5" y=".5" width="1199" height="379" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity=".08"/>
 </g>
