@@ -73,6 +73,31 @@ No es código abierto: lo ofrezco como servicio. Si tienes un restaurante y te i
 
 <br>
 
+## Infraestructura
+
+<details>
+<summary><b>Infraestructura y Linux: ecosistemas privados y soberanos</b></summary>
+
+<br>
+
+Además de programar, diseño, monto y mantengo infraestructura propia sobre Linux. Mi propio ecosistema de servidores, estaciones de trabajo y teléfonos es donde aprendí, y sigue en uso todos los días.
+
+**Administración de Linux.** Servidores encendidos 24/7 y estaciones de trabajo con Ubuntu. Servicios y tareas programadas con systemd, scripting en Bash y acceso remoto por SSH. Sé sacarle rendimiento a hardware modesto y con poca memoria.
+
+**Redes privadas y seguridad.** Redes en malla cifradas con Tailscale, con los servicios escuchando solo dentro de la red privada y nada expuesto a internet. Firewall con UFW, mínimo privilegio y secretos siempre fuera del código.
+
+**Respaldos y recuperación.** Respaldos cifrados y deduplicados con restic, con varias copias y una fuera del sitio, cifrada de extremo a extremo. Poda y verificación periódica de los repositorios de respaldo, y monitoreo con healthchecks.io para enterarme si algo falla.
+
+**Sincronización sin nubes de terceros.** Archivos y notas sincronizados entre computadores y teléfonos con Syncthing, sin servidores intermedios.
+
+**Servicios autoalojados.** Git propio con repositorios bare por SSH y comandos restringidos (GitHub queda solo como vitrina de lo público). Notificaciones push propias con ntfy. Bases de datos ligeras con SQLite en modo WAL, y PostgreSQL cuando el proyecto lo pide.
+
+**IA local y agentes.** Modelos de lenguaje locales con llama.cpp que se encienden bajo demanda. Varios agentes de programación (Claude Code, Opencode y otros) trabajan sobre los mismos repositorios con reglas comunes y una memoria compartida autoalojada, conectada por MCP.
+
+</details>
+
+<br>
+
 ## Con qué construyo
 
 <picture>
