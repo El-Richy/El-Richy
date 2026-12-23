@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="presentation">
+<defs>
+<linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#D9520F" stop-opacity="0"/><stop offset=".5" stop-color="#D9520F" stop-opacity=".9"/><stop offset="1" stop-color="#D9520F" stop-opacity="0"/></linearGradient>
+<linearGradient id="base" x1="0" x2="1"><stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset=".5" stop-color="#000000" stop-opacity=".22"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></linearGradient>
+<style>
+@keyframes sweep{0%{transform:translateX(-260px)}100%{transform:translateX(1200px)}}
+@keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
+.beam{animation:sweep 9s cubic-bezier(.45,0,.55,1) infinite}
+.dot{animation:breathe 4.5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.beam{display:none}.dot{animation:none}}
+</style>
+</defs>
+<rect x="0" y="11.5" width="1200" height="1" fill="url(#base)"/>
+<rect class="beam" x="0" y="11" width="260" height="2" rx="1" fill="url(#beam)"/>
+<path class="dot" d="M600 5 L607 12 L600 19 L593 12 Z" fill="#D9520F"/>
+</svg>
