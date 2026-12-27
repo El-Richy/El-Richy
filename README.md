@@ -8,7 +8,7 @@
 
 Construyo herramientas pequeñas que resuelven un problema concreto y siguen funcionando sin que nadie las cuide. Trabajo entre tres mundos que se cruzan más de lo que parece:
 
-- **Apps web, móviles y de escritorio.** PWAs, apps Android con Capacitor y sitios estáticos que cargan rápido y no piden cuenta.
+- **Apps web y móviles.** PWAs, apps Android con Capacitor y sitios estáticos que cargan rápido y no piden cuenta.
 - **Herramientas con IA.** Agentes y asistentes que me ayudan a programar, investigar y ordenar el trabajo.
 - **Trading algorítmico.** Estrategias y EAs para MetaTrader 5 (MQL5) e indicadores en TradingView, con Python para investigar y validar antes de arriesgar un peso.
 
@@ -68,7 +68,7 @@ No es código abierto: lo ofrezco como servicio. Si tienes un restaurante y te i
 
 ## Ahora mismo
 
-- **Symbolon:** un chat de IA que corre entero en tu navegador, con tu propia clave, y te muestra **qué vio el modelo** en cada respuesta. Pronto por aquí.
+- **Symbolon:** un chat de IA que corre entero en tu navegador, con tu propia clave, y te muestra **qué vio el modelo** en cada respuesta. [Pruébalo](https://symbolon-chat.pages.dev) o [mira el código](https://github.com/El-Richy/symbolon).
 - Investigación y validación de estrategias de trading algorítmico.
 
 <br>
